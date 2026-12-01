@@ -256,6 +256,11 @@ body.tokyo-theme #online-service .online-service-launcher{background:var(--a-aci
           mark: '<circle cx="100" cy="98" r="46" fill="url(#' + id + 'g)" stroke="#09090B" stroke-width="5"/><path d="M62 96A38 38 0 0 1 134 80C122 94 108 98 96 92C82 85 70 88 62 96Z" fill="#FFFFFF" stroke="#09090B" stroke-width="3.5" stroke-linejoin="round"/><path d="M138 100A38 38 0 0 1 66 116C78 102 92 98 104 104C118 111 130 108 138 100Z" fill="#FFFFFF" stroke="#09090B" stroke-width="3.5" stroke-linejoin="round"/>'
             + (isTile ? '' : '<text x="100" y="184" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="18" letter-spacing="4" fill="#FFE082" stroke="#09090B" stroke-width="3" paint-order="stroke">SUNO</text>')
         },
+        kyc: {
+          bg: '#0C1E2B', ray: '#38BDF8', plate: '#0284C7',
+          mark: '<rect x="50" y="62" width="102" height="74" rx="14" fill="#09090B"/><rect x="46" y="58" width="102" height="74" rx="14" fill="#F8FAFC" stroke="#09090B" stroke-width="5"/><rect x="56" y="70" width="34" height="44" rx="7" fill="#BAE6FD" stroke="#09090B" stroke-width="3.5"/><circle cx="73" cy="85" r="7.5" fill="#09090B"/><path d="M61 111c0-7 5-12 12-12s12 5 12 12z" fill="#09090B"/><rect x="99" y="75" width="38" height="8" rx="4" fill="#09090B"/><rect x="99" y="90" width="28" height="7" rx="3.5" fill="#0284C7"/><rect x="99" y="104" width="22" height="7" rx="3.5" fill="#94A3B8"/><circle cx="141" cy="123" r="24" fill="#09090B"/><circle cx="138" cy="120" r="24" fill="#E2FF00" stroke="#09090B" stroke-width="5"/><path d="M126 120l8 8 16-17" fill="none" stroke="#09090B" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>'
+            + (isTile ? '' : '<text x="100" y="184" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="18" letter-spacing="4" fill="#E2FF00" stroke="#09090B" stroke-width="3" paint-order="stroke">KYC</text>')
+        },
         figma: {
           bg: '#1A162B', ray: '#FF2E93', plate: '#18181B',
           mark: '<g transform="translate(46,38) scale(4.6)" stroke="#09090B" stroke-width="1"><path d="M8.5 2H12v7H8.5a3.5 3.5 0 1 1 0-7z" fill="#F24E1E"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z" fill="#FF7262"/><path d="M15.5 9a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7z" fill="#1ABCFE"/><path d="M8.5 9H12v7H8.5a3.5 3.5 0 1 1 0-7z" fill="#A259FF"/><path d="M8.5 16H12v3.5a3.5 3.5 0 1 1-3.5-3.5z" fill="#0ACF83"/></g>'
@@ -289,6 +294,7 @@ body.tokyo-theme #online-service .online-service-launcher{background:var(--a-aci
     }
 
     var MATCHERS = [
+      [/kyc|实名认证|身份认证|人脸认证|护照认证|实名代过/i, 'kyc'],
       [/接码|疑难|解惑|答疑|咨询|人工|排查|微信|\bwx\b/i, 'support'],
       [/反重力|antigravity|\bagy\b/i, 'antigravity'],
       [/邮箱|gmail/i, 'gmail'], [/gemini|谷歌|google/i, 'gemini'], [/chatgpt|openai|\bgpt\b/i, 'openai'],
@@ -302,6 +308,7 @@ body.tokyo-theme #online-service .online-service-launcher{background:var(--a-aci
     function matchBadge(name) {
       if (/接码|疑难|解惑|答疑|微信|\bwx\b/i.test(name)) return { r: 'r', b: '人工协助', bt: 'mint' };
       if (/超[级]?低价|特价|最低价|限时/.test(name)) return { r: 'sr', b: '特价', bt: 'hot' };
+      if (/kyc|实名认证|身份认证|护照认证/i.test(name)) return { r: 'sr', b: 'KYC 认证', bt: 'cyan' };
       if (/200\s*美刀/.test(name)) return { r: 'ssr', b: '直充 $200', bt: 'std' };
       if (/100\s*美刀/.test(name) && /gpt|chatgpt/i.test(name)) return { r: 'ssr', b: '直充 $100', bt: 'std' };
       if (/\bsuper\b/i.test(name)) return { r: 'ssr', b: 'SUPER', bt: 'std' };
