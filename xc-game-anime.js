@@ -46,28 +46,24 @@ body.tokyo-theme .tokyo-nav a.tokyo-button-dark,body.tokyo-theme .tokyo-button.t
 body.tokyo-theme .tokyo-nav a.tokyo-button-dark *,body.tokyo-theme .tokyo-button.tokyo-button-dark *,body.tokyo-theme .item-search-trigger *{color:#09090B!important;fill:#09090B!important}
 body.tokyo-theme .tokyo-auth-actions{display:flex!important;align-items:center!important;gap:8px!important;flex-wrap:nowrap!important}
 
-/* 1.5 首页「长期招代理」绝区零潮酷漫画 Banner（左右边缘与导航/目录完全对齐） */
-body.tokyo-theme #xc-agent-banner{position:relative!important;overflow:hidden!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:22px!important;width:100%!important;margin:0 0 18px!important;padding:22px 24px!important;box-sizing:border-box!important;background:radial-gradient(rgba(255,255,255,.07) 1.1px,transparent 1.1px),radial-gradient(ellipse 52% 95% at 96% 12%,rgba(255,46,147,.26),transparent 65%),radial-gradient(ellipse 46% 90% at 8% 100%,rgba(56,189,248,.18),transparent 62%),linear-gradient(125deg,#131320 0%,#1B132B 56%,#11192A 100%)!important;background-size:14px 14px,100% 100%,100% 100%,100% 100%!important;border:2.5px solid #000!important;border-top:4px solid var(--a-acid)!important;border-radius:16px!important;box-shadow:5px 5px 0 var(--a-acid)!important;color:#FFF!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-left{position:relative!important;z-index:2!important;flex:1 1 auto!important;min-width:0!important;display:flex!important;flex-direction:column!important;gap:9px!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-top{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-kicker{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:3px 10px!important;background:var(--a-pink)!important;border:2px solid #000!important;border-radius:5px!important;color:#FFF!important;font-size:11px!important;font-weight:900!important;letter-spacing:.06em!important;transform:skewX(-8deg)!important;box-shadow:2px 2px 0 #000!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-host{font-size:12px!important;font-weight:700!important;color:#A1A1AA!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-host b{color:var(--a-cyan)!important;font-weight:800!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-title{margin:0!important;font-size:24px!important;font-weight:900!important;line-height:1.28!important;color:#FFF!important;text-shadow:3px 3px 0 #000!important;letter-spacing:.01em!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-title em{font-style:normal!important;color:var(--a-acid)!important}
+/* 1.5 首页「代理特价 ¥19.9」动漫科技风 Banner（无域名通用，左右边缘与导航/目录完全对齐） */
+body.tokyo-theme #xc-agent-banner{position:relative!important;overflow:hidden!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:22px!important;width:100%!important;margin:0 0 18px!important;padding:20px 24px!important;box-sizing:border-box!important;background:radial-gradient(ellipse 48% 95% at 96% 12%,rgba(255,46,147,.2),transparent 68%),radial-gradient(ellipse 44% 85% at 6% 100%,rgba(56,189,248,.16),transparent 65%),linear-gradient(125deg,#12131E 0%,#1A152B 58%,#101A2B 100%)!important;border:2.5px solid #000!important;border-top:3.5px solid var(--a-acid)!important;border-radius:16px!important;box-shadow:5px 5px 0 var(--a-acid)!important;color:#F8FAFC!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-left{flex:1 1 auto!important;min-width:0!important;display:flex!important;flex-direction:column!important;gap:9px!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-head{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-title{margin:0!important;font-size:21px!important;font-weight:900!important;line-height:1.3!important;color:#FFFFFF!important;text-shadow:2px 2px 0 #000!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-promo{display:inline-flex!important;align-items:baseline!important;gap:6px!important;padding:3px 11px!important;background:linear-gradient(95deg,#FF2E93 0%,#D91B76 100%)!important;border:2px solid #000!important;border-radius:8px!important;color:#FFFFFF!important;font-size:12px!important;font-weight:900!important;transform:skewX(-8deg)!important;box-shadow:3px 3px 0 #000!important;white-space:nowrap!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-promo strong{font-size:17px!important;font-weight:900!important;color:var(--a-acid)!important;letter-spacing:-.02em!important;text-shadow:1.5px 1.5px 0 #000!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-sub{margin:0!important;font-size:13px!important;font-weight:500!important;color:#A1A1AA!important;line-height:1.5!important}
 body.tokyo-theme #xc-agent-banner .xc-ab-tags{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:7px!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-tag{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:3px 10px!important;background:#1A1A29!important;border:1.5px solid #000!important;border-radius:6px!important;color:#E4E4E7!important;font-size:11.5px!important;font-weight:800!important;box-shadow:2px 2px 0 #000!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-actions{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:9px!important;margin-top:3px!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-cta{display:inline-flex!important;align-items:center!important;gap:6px!important;padding:8px 16px!important;background:var(--a-acid)!important;border:2px solid #000!important;border-radius:10px!important;color:#09090B!important;font-size:13px!important;font-weight:900!important;text-decoration:none!important;box-shadow:3px 3px 0 var(--a-pink)!important;transition:transform .15s ease,box-shadow .15s ease!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-tag{display:inline-flex!important;align-items:center!important;padding:3.5px 10px!important;background:#191928!important;border:1.5px solid #000!important;border-radius:7px!important;color:#E4E4E7!important;font-size:11.5px!important;font-weight:700!important;box-shadow:2px 2px 0 #000!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-actions{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px!important;margin-top:2px!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-cta{display:inline-flex!important;align-items:center!important;gap:5px!important;padding:8px 16px!important;background:var(--a-acid)!important;border:2px solid #000!important;border-radius:10px!important;color:#09090B!important;font-size:13px!important;font-weight:900!important;text-decoration:none!important;box-shadow:3px 3px 0 var(--a-pink)!important;transition:transform .15s ease,box-shadow .15s ease!important}
 body.tokyo-theme #xc-agent-banner .xc-ab-cta:hover{transform:translate(-1px,-2px)!important;box-shadow:5px 5px 0 var(--a-pink)!important;color:#09090B!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-copy{display:inline-flex!important;align-items:center!important;gap:6px!important;padding:8px 13px!important;background:#191928!important;border:2px solid #000!important;border-radius:10px!important;color:#FFF!important;font-size:12.5px!important;font-weight:800!important;cursor:pointer!important;box-shadow:3px 3px 0 var(--a-cyan)!important;transition:transform .15s ease,border-color .15s ease!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-copy:hover{transform:translate(-1px,-1px)!important;border-color:var(--a-cyan)!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-copy b{color:var(--a-acid)!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-grid{position:relative!important;z-index:2!important;display:grid!important;grid-template-columns:repeat(2,minmax(122px,1fr))!important;gap:10px!important;flex:0 0 auto!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-brand{display:flex!important;align-items:center!important;gap:9px!important;padding:10px 13px!important;background:#161624!important;border:2px solid #000!important;border-radius:11px!important;color:#FFF!important;font-size:13px!important;font-weight:900!important;cursor:pointer!important;box-shadow:3px 3px 0 #000!important;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-brand:hover{transform:translate(-2px,-2px)!important;border-color:var(--a-acid)!important;box-shadow:4px 4px 0 var(--a-acid)!important;background:#1E1E30!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-bico{width:26px!important;height:26px!important;border-radius:7px!important;overflow:hidden!important;border:1.5px solid #000!important;flex-shrink:0!important;display:inline-flex!important}
-body.tokyo-theme #xc-agent-banner .xc-ab-bico svg{width:100%!important;height:100%!important;display:block!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-copy{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:8px 13px!important;background:#181826!important;border:2px solid #000!important;border-radius:10px!important;color:#E4E4E7!important;font-size:12.5px!important;font-weight:700!important;cursor:pointer!important;box-shadow:3px 3px 0 var(--a-cyan)!important;transition:transform .15s ease,border-color .15s ease!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-copy:hover{transform:translate(-1px,-1px)!important;border-color:var(--a-cyan)!important;color:#FFF!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-grid{display:grid!important;grid-template-columns:repeat(2,minmax(108px,1fr))!important;gap:9px!important;flex:0 0 auto!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-brand{display:flex!important;align-items:center!important;justify-content:center!important;padding:10px 15px!important;background:#161624!important;border:2px solid #000!important;border-radius:10px!important;color:#F1F5F9!important;font-size:13px!important;font-weight:800!important;cursor:pointer!important;box-shadow:3px 3px 0 #000!important;transition:.15s ease!important}
+body.tokyo-theme #xc-agent-banner .xc-ab-brand:hover{transform:translate(-1px,-2px)!important;border-color:var(--a-acid)!important;box-shadow:4px 4px 0 var(--a-acid)!important;color:#FFF!important}
 
 body.tokyo-theme .panel{background:var(--a-panel)!important;border:2.5px solid #000!important;border-radius:16px!important;box-shadow:5px 5px 0 rgba(226,255,0,.28)!important;color:#FFF!important}
 body.tokyo-theme .panel-header{background:transparent!important;border-bottom:2px dashed rgba(226,255,0,.22)!important}
@@ -210,13 +206,13 @@ body.tokyo-theme #online-service .online-service-launcher{background:var(--a-aci
   body.tokyo-theme .xc-must-title{font-size:12.5px!important}
   body.tokyo-theme .xc-must-sub{display:none!important}
   body.tokyo-theme .xc-must-go{padding:5px 9px!important;font-size:11px!important}
-  body.tokyo-theme #xc-agent-banner{flex-direction:column!important;align-items:stretch!important;gap:12px!important;padding:14px 14px 15px!important;margin:0 0 12px!important;box-shadow:4px 4px 0 var(--a-acid)!important}
-  body.tokyo-theme #xc-agent-banner .xc-ab-title{font-size:18px!important}
-  body.tokyo-theme #xc-agent-banner .xc-ab-tag{font-size:10.5px!important;padding:2.5px 8px!important}
-  body.tokyo-theme #xc-agent-banner .xc-ab-cta,body.tokyo-theme #xc-agent-banner .xc-ab-copy{padding:7px 12px!important;font-size:12px!important}
+  body.tokyo-theme #xc-agent-banner{flex-direction:column!important;align-items:stretch!important;gap:12px!important;padding:15px!important;margin:0 0 12px!important}
+  body.tokyo-theme #xc-agent-banner .xc-ab-title{font-size:17px!important}
+  body.tokyo-theme #xc-agent-banner .xc-ab-sub{font-size:12px!important}
+  body.tokyo-theme #xc-agent-banner .xc-ab-tag{font-size:11px!important;padding:3px 9px!important}
+  body.tokyo-theme #xc-agent-banner .xc-ab-cta,body.tokyo-theme #xc-agent-banner .xc-ab-copy{padding:6px 12px!important;font-size:12px!important}
   body.tokyo-theme #xc-agent-banner .xc-ab-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;width:100%!important}
-  body.tokyo-theme #xc-agent-banner .xc-ab-brand{flex-direction:column!important;justify-content:center!important;gap:4px!important;padding:7px 4px!important;font-size:11px!important}
-  body.tokyo-theme #xc-agent-banner .xc-ab-bico{width:24px!important;height:24px!important}
+  body.tokyo-theme #xc-agent-banner .xc-ab-brand{padding:7px 4px!important;font-size:11.5px!important}
 }
 `;
     (document.head || document.documentElement).appendChild(style);
@@ -384,28 +380,27 @@ body.tokyo-theme #online-service .online-service-launcher{background:var(--a-aci
       banner.id = 'xc-agent-banner';
       banner.innerHTML = ''
         + '<div class="xc-ab-left">'
-        + '  <div class="xc-ab-top">'
-        + '    <span class="xc-ab-kicker">🔥 长期招代理 · AGENT WANTED</span>'
-        + '    <span class="xc-ab-host">⭐ 收藏本站不迷路！</span>'
+        + '  <div class="xc-ab-head">'
+        + '    <h2 class="xc-ab-title">欢迎来到 ' + brandName + '，本店长期招代理</h2>'
+        + '    <span class="xc-ab-promo">🔥 代理特价 <strong>¥19.9</strong></span>'
         + '  </div>'
-        + '  <h2 class="xc-ab-title">欢迎来到 ' + brandName + '，本店<em>长期招代理</em></h2>'
+        + '  <p class="xc-ab-sub">收藏本站不迷路 · 独立分站 · 代理价拿货 · 无需囤货</p>'
         + '  <div class="xc-ab-tags">'
-        + '    <span class="xc-ab-tag">⚡ 官方渠道</span>'
-        + '    <span class="xc-ab-tag">🚀 自动发货</span>'
-        + '    <span class="xc-ab-tag">💳 支付宝 / USDT</span>'
-        + '    <span class="xc-ab-tag">🛡️ 售后保障</span>'
-        + '    <span class="xc-ab-tag">👑 独立分站 · 无需囤货</span>'
+        + '    <span class="xc-ab-tag">官方渠道</span>'
+        + '    <span class="xc-ab-tag">自动发货</span>'
+        + '    <span class="xc-ab-tag">支付宝 / USDT</span>'
+        + '    <span class="xc-ab-tag">售后保障</span>'
         + '  </div>'
         + '  <div class="xc-ab-actions">'
-        + '    <a class="xc-ab-cta" href="/user/group/index">⚡ 立即开通代理 →</a>'
-        + '    <button type="button" class="xc-ab-copy" data-qq="3145296628">💬 代理咨询 QQ：<b>3145296628</b></button>'
+        + '    <a class="xc-ab-cta" href="/user/group/index">⚡ ¥19.9 开通代理 →</a>'
+        + '    <button type="button" class="xc-ab-copy" data-qq="3145296628">代理咨询 QQ：3145296628</button>'
         + '  </div>'
         + '</div>'
         + '<div class="xc-ab-grid">'
-        + '  <button type="button" class="xc-ab-brand" data-kw="gpt"><span class="xc-ab-bico">' + makeArt('openai', true) + '</span><span>ChatGPT</span></button>'
-        + '  <button type="button" class="xc-ab-brand" data-kw="claude"><span class="xc-ab-bico">' + makeArt('claude', true) + '</span><span>Claude</span></button>'
-        + '  <button type="button" class="xc-ab-brand" data-kw="谷歌|gemini"><span class="xc-ab-bico">' + makeArt('gemini', true) + '</span><span>Gemini</span></button>'
-        + '  <button type="button" class="xc-ab-brand" data-kw="grok"><span class="xc-ab-bico">' + makeArt('grok', true) + '</span><span>Grok</span></button>'
+        + '  <button type="button" class="xc-ab-brand" data-kw="gpt">ChatGPT</button>'
+        + '  <button type="button" class="xc-ab-brand" data-kw="claude">Claude</button>'
+        + '  <button type="button" class="xc-ab-brand" data-kw="谷歌|gemini">Gemini</button>'
+        + '  <button type="button" class="xc-ab-brand" data-kw="grok">Grok</button>'
         + '</div>';
       var copyBtn = banner.querySelector('.xc-ab-copy');
       if (copyBtn) {
@@ -414,9 +409,9 @@ body.tokyo-theme #online-service .online-service-launcher{background:var(--a-aci
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(qq).catch(function () {});
           }
-          var orig = copyBtn.innerHTML;
-          copyBtn.innerHTML = '✅ 已复制代理 QQ：<b>' + qq + '</b>（备注代理咨询）';
-          setTimeout(function () { copyBtn.innerHTML = orig; }, 2200);
+          var orig = copyBtn.textContent;
+          copyBtn.textContent = '已复制 QQ：' + qq + ' ✓';
+          setTimeout(function () { copyBtn.textContent = orig; }, 2000);
         };
       }
       var bBtns = banner.querySelectorAll('.xc-ab-brand');
